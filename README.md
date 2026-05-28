@@ -12,6 +12,9 @@ PrinterOS/
 │   │   ├── MotionController.h   — Step planning, Bresenham interpolation, validation
 │   │   ├── PrintEngine.h        — Multithreaded print orchestrator with signal handling
 │   │   └── SerialProtocol.h     — Host-to-printer serial framing and checksums
+│   ├── ui/
+│   │   ├── main.cpp             — Qt bridge class exposing engine to QML
+│   │   └── Main.qml             — Printer dashboard UI with temp gauges & G-code preview
 │   └── main_cli.cpp             — CLI entry point
 ├── tests/
 │   └── test_all.cpp             — 24 unit tests
