@@ -1,0 +1,45 @@
+; PrinterOS Sample — 20mm Calibration Cube
+; Generated for testing purposes
+G28 ; Home all axes
+M104 S200 ; Set hotend to 200C
+M140 S60 ; Set bed to 60C
+M109 S200 ; Wait for hotend
+M190 S60 ; Wait for bed
+G92 E0 ; Reset extruder
+; Layer 1 — z=0.2mm
+G1 Z0.2 F600
+G1 X10 Y10 F1500
+G1 X30 Y10 E0.8 F1200
+G1 X30 Y30 E1.6
+G1 X10 Y30 E2.4
+G1 X10 Y10 E3.2
+; Layer 2 — z=0.4mm
+G1 Z0.4 F600
+G1 X10 Y10 F1500
+G1 X30 Y10 E4.0 F1200
+G1 X30 Y30 E4.8
+G1 X10 Y30 E5.6
+G1 X10 Y10 E6.4
+; Layer 3 — z=0.6mm
+G1 Z0.6 F600
+G1 X10 Y10 F1500
+G1 X30 Y10 E7.2 F1200
+G1 X30 Y30 E8.0
+G1 X10 Y30 E8.8
+G1 X10 Y10 E9.6
+; Layer 4 — z=0.8mm
+G1 Z0.8 F600
+G1 X10 Y10 F1500
+G1 X30 Y10 E10.4 F1200
+G1 X30 Y30 E11.2
+G1 X10 Y30 E12.0
+G1 X10 Y10 E12.8
+; Layer 5 — z=1.0mm
+G1 Z1.0 F600
+G1 X10 Y10 F1500
+G1 X30 Y10 E13.6 F1200
+G1 X30 Y30 E14.4
+G1 X10 Y30 E15.2
+G1 X10 Y10 E16.0
+M107 ; Fan off
+G28 ; Home

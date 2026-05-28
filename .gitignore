@@ -1,0 +1,8 @@
+build/
+*.o
+*.json
+.DS_Store
+.idea/
+.vscode/
+printeros
+run_tests
